@@ -31,7 +31,7 @@ CNAME (ridni.app)  .nojekyll                        ← never remove
 ```
 
 - Languages: `en uk ru pl de es fr` (same as the app). English at the root, others under `/<lang>/`.
-- Slugs: `index privacy terms support delete-account` (+ `404` in `en` only).
+- Slugs: `index privacy terms support delete-account doctor` (+ `404` in `en` only). `doctor` (D-354) is the page the doctor PDF's QR opens; nothing on the site or in the app links to it, and it must never hold anything about a child.
 - First line of every page file: `<!-- title: ... | description: ... -->` (used for `<title>`, meta, OG).
 - Body is the inner HTML of `<main>`: `h1`, `h2`, `p`, `ul/li`, `strong/em/a`. Prose pages get class `prose`
   automatically; `index` and `404` do not.
